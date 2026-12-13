@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>body{margin:0}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
-<title>SONYX by Soniya · GTA 6 Live from Nepal (PS5 Streams &amp; Shorts)</title>
+<title>SONYX by Soniya · GTA 6 Tips Daily &amp; Live PS5 Streams from Nepal</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="SONYX by Soniya: the full GTA 6 story played live on PS5 from Nepal. Streams, Shorts, gaming facts and merch.">
+<meta name="description" content="SONYX by Soniya: a new GTA 6 tip every day, plus the full story streamed live on PS5 from Nepal. Unofficial fan channel.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://sonyxbysoniya.github.io/">
 <meta property="og:type" content="website">
@@ -27,29 +27,29 @@
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700;800&family=Chakra+Petch:wght@500;600;700&family=Yellowtail&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600;1,800&family=Barlow:wght@400;500;600;700;800&family=Chakra+Petch:wght@500;600;700&family=Yellowtail&display=swap">
 <style>
 /* Layout concept: "Vice City night broadcast". A sticky HUD bar, image-backed hero with a live drop countdown,
    then bands that each hand the visitor to a platform. Deliberately single dark theme (neon night). */
 :root{
-  --night:#13072a;        /* page ground: Vice City night violet */
-  --night-2:#1b0a38;      /* alternate band */
-  --panel:#24104a;        /* raised surface */
-  --panel-2:#2f1660;      /* hover / active surface */
-  --line:#3b1d6e;         /* hairline */
-  --line-2:#5a2e98;       /* strong hairline */
+  --night:#08050d;        /* page ground: Vice City night violet */
+  --night-2:#0e0817;      /* alternate band */
+  --panel:#160d24;        /* raised surface */
+  --panel-2:#201233;      /* hover / active surface */
+  --line:#2c1646;         /* hairline */
+  --line-2:#5b2a7a;       /* strong hairline */
   --fg:#fff7fc;           /* text */
   --muted:#d2bff0;        /* secondary text */
   --dim:#a08bc6;          /* tertiary text */
-  --ink:#1b0533;          /* outline ink for sticker text */
+  --ink:#12031f;          /* outline ink for sticker text */
   --orange:#ff7a3d;       /* sunset orange */
   --teal:#22e1d0;         /* Leonida sky teal */
-  --pink:#ff2d78;         /* brand pink (text, glow) */
+  --pink:#ff2d87;         /* brand pink (text, glow) */
   --pink-2:#e91e63;       /* brand pink (fills) */
-  --yellow:#ffe600;       /* brand yellow */
+  --yellow:#ff2d87;       /* SONYX pink accent */
   --violet:#8b5cf6;       /* neon violet from the logo */
-  --sunset:linear-gradient(90deg,#ff2d78 0%,#ff7a3d 55%,#ffd23f 100%);
-  --sky:linear-gradient(180deg,#2a0b5e 0%,#7a1a8c 38%,#ff2d78 68%,#ff7a3d 88%,#ffd23f 100%);
+  --sunset:linear-gradient(90deg,#ff2d87 0%,#ff5fa8 55%,#ffffff 100%);
+  --sky:linear-gradient(180deg,#12031f 0%,#4a0f5c 45%,#ff2d87 100%);
   --display:"Anton","Impact","Arial Narrow Bold",sans-serif;
   --script:"Yellowtail","Brush Script MT",cursive;
   --body:"Barlow","Segoe UI",system-ui,sans-serif;
@@ -461,6 +461,48 @@ footer{border-top:1px solid var(--line);background:var(--night-2);padding-block:
   *,*::before,*::after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
 }
+
+/* v2 theme additions */
+body{background:radial-gradient(1200px 600px at 80% -10%,rgba(255,45,135,.16),transparent 60%),var(--night)}
+.hero h1 span,.h2 em{text-shadow:0 0 28px rgba(255,45,135,.55)}
+.stars .on{color:#fff}
+.btn.yt,.btn.y{box-shadow:0 0 24px rgba(255,45,135,.45)}
+.tip{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:2px solid rgba(255,45,135,.55);box-shadow:0 0 22px rgba(255,45,135,.25);display:block;scroll-snap-align:start;transition:transform .2s,box-shadow .2s}
+.tip:hover{transform:translateY(-6px);box-shadow:0 0 34px rgba(255,45,135,.6)}
+.tip img{width:100%;height:100%;object-fit:cover;display:block}
+.tip .soon{position:absolute;inset:auto 0 0 0;padding:10px;text-align:center;font-family:var(--hud);font-size:12px;letter-spacing:.12em;background:linear-gradient(transparent,rgba(8,5,13,.92));color:#fff}
+.tip.up img{filter:saturate(.6) brightness(.7)}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.why>div{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.why b{font-family:var(--display);font-weight:400;font-size:44px;color:var(--yellow);line-height:1}
+.why h3{margin:10px 0 6px;font-size:22px}.why p{margin:0;color:var(--muted);line-height:1.55}
+@media(max-width:760px){.why{grid-template-columns:1fr}}
+
+/* v3: girly, elegant, classic, sassy */
+:root{--display:"Playfair Display","Georgia",serif;--gold:#f6d9a8;--blush:#ffd6e7;--teal:#f6d9a8;--night:#10060f;--night-2:#170a16;--panel:#1d0d1c;--panel-2:#2a1229;--line:#4a2142;--line-2:#a8587f;--fg:#fff4f8;--muted:#f0cfdd;--dim:#c79bb0;--yellow:#ff5fa3}
+body{background:radial-gradient(900px 500px at 85% -5%,rgba(255,95,163,.22),transparent 60%),radial-gradient(700px 500px at 0% 40%,rgba(246,217,168,.07),transparent 60%),var(--night)}
+.h2,.hero h1,.stat b,.why b,.phead h1{font-family:var(--display);font-weight:800;letter-spacing:0;text-shadow:0 2px 24px rgba(255,95,163,.35)}
+.h2 em,.hero h1 span,.phead h1 em{font-style:italic;font-weight:600;background:linear-gradient(90deg,#ffb3d3,#ff5fa3 55%,#f6d9a8);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+.hero h1{font-size:clamp(38px,4.8vw,64px);line-height:1.05}
+.h2{line-height:1.08}
+.stat b{font-size:40px;color:var(--blush);text-shadow:none}
+.eyebrow{color:var(--gold);letter-spacing:.3em;font-weight:600}
+.eyebrow::before{content:"\2726\00a0";color:#ff5fa3}
+.btn{border:1px solid rgba(246,217,168,.55);box-shadow:0 8px 26px rgba(255,45,135,.18);font-weight:700;letter-spacing:.02em}
+.btn.yt,.btn.y{background:linear-gradient(135deg,#ff2d87,#ff6fae);color:#fff;border-color:rgba(255,255,255,.55);box-shadow:0 10px 30px rgba(255,45,135,.45)}
+.more{color:var(--gold)}
+.stats,.why>div,.vcard,.acard,.story-card,.feature,.merch-band{border-color:rgba(246,217,168,.28)!important}
+.stats,.why>div,.feature,.story-card,.merch-band{background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,45,135,.06)),var(--panel)!important;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.tip{border:1.5px solid rgba(246,217,168,.6);border-radius:22px;box-shadow:0 14px 34px rgba(255,45,135,.28)}
+.why h3{font-family:var(--display);font-weight:600;font-style:italic;font-size:24px;color:var(--blush)}
+.why b{color:var(--gold);font-weight:600}
+.drop{border-color:rgba(246,217,168,.4)}
+.ticker{background:linear-gradient(90deg,#ff2d87,#ff8fc0,#f6d9a8)}
+.ticker span{font-family:var(--display);font-style:italic;font-weight:800;letter-spacing:.02em}
+.brand b{font-family:var(--display)}
+.vcard h3,.acard h3,.feature h3{font-family:var(--display);font-weight:600}
+.final .h2{font-size:clamp(40px,6vw,80px)}
+.h2,.hero h1,.stat b,.why b,.ticker span,.why h3{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
 </style>
 </head>
 <body>
@@ -494,7 +536,7 @@ footer{border-top:1px solid var(--line);background:var(--night-2);padding-block:
   <div class="wrap">
     <a class="brand" href="#home" aria-label="SONYX home"><img src="assets/logo-180.png" alt=""><span>SONY<b>X</b></span></a>
     <nav class="nav" aria-label="Main">
-      <a href="#home">Home</a><a href="#watch">Watch</a><a href="#story">GTA 6 Story</a><a href="#hub">Gaming Hub</a><a href="#store">Store</a><a href="#about">About</a>
+      <a href="#home">Home</a><a href="#watch">Watch</a><a href="#story">GTA 6 Story</a><a href="#hub">Gaming Hub</a><a href="#about">About</a>
     </nav>
     <div class="end">
       <a class="btn sm" href="https://www.instagram.com/sonyxbysoniya" target="_blank" rel="noopener"><svg class="ico"><use href="#i-cam"/></svg>Follow</a>
@@ -510,7 +552,7 @@ footer{border-top:1px solid var(--line);background:var(--night-2);padding-block:
     <button class="menu-btn" style="display:grid" id="menuClose" aria-label="Close menu"><svg class="ico"><use href="#i-x"/></svg></button>
   </div>
   <nav aria-label="Mobile">
-    <a href="#home">Home</a><a href="#watch">Watch</a><a href="#story">GTA 6 Story</a><a href="#hub">Gaming Hub</a><a href="#store">Store</a><a href="#about">About</a><a href="#links">All links</a>
+    <a href="#home">Home</a><a href="#watch">Watch</a><a href="#story">GTA 6 Story</a><a href="#hub">Gaming Hub</a><a href="#about">About</a><a href="#links">All links</a>
   </nav>
   <div class="btns">
     <a class="btn yt" href="https://www.youtube.com/@SONYXBYSONIYA?sub_confirmation=1" target="_blank" rel="noopener"><svg class="ico"><use href="#i-yt"/></svg>Subscribe on YouTube</a>
@@ -527,25 +569,25 @@ footer{border-top:1px solid var(--line);background:var(--night-2);padding-block:
     <svg class="palms l" viewBox="0 0 200 300" aria-hidden="true"><use href="#palm"/></svg><svg class="palms r" viewBox="0 0 200 300" aria-hidden="true"><use href="#palm"/></svg>
     <div class="wrap">
       <div>
-        <span class="drop"><span class="pulse"></span>Next clip drops in <strong class="cd">--:--:--</strong></span>
+        <span class="drop"><span class="pulse"></span>Next tip drops in <strong class="cd">--:--:--</strong></span>
         <div class="stars" aria-hidden="true"><svg class="on"><use href="#i-star"/></svg><svg class="on"><use href="#i-star"/></svg><svg class="on"><use href="#i-star"/></svg><svg class="on"><use href="#i-star"/></svg><svg class="on"><use href="#i-star"/></svg><svg class="off"><use href="#i-star"/></svg></div>
         <div class="id">
           <div class="ring"><img src="assets/logo.webp" alt="SONYX by Soniya logo"></div>
           <div class="wordmark" aria-label="SONYX by Soniya"><span class="word">SONYX</span><span class="script">by Soniya</span></div>
         </div>
-        <h1>GTA 6, played live <span>from Nepal.</span></h1>
-        <p class="lead">The full GTA 6 story, chapter by chapter, streamed live on PS5. Plus the fails, the chaos and the moments you have to see twice.</p>
+        <h1>A new GTA 6 tip <span>every day, darling.</span></h1>
+        <p class="lead">Glam, gutsy and a little bit chaotic. Secrets, money tricks and hidden Vice City details in 60 seconds, plus the full GTA 6 story live on PS5 from Nepal. Unofficial fan channel.</p>
         <div class="btns">
           <a class="btn yt" href="https://www.youtube.com/@SONYXBYSONIYA?sub_confirmation=1" target="_blank" rel="noopener"><svg class="ico"><use href="#i-yt"/></svg>Subscribe on YouTube</a>
           <a class="btn" href="https://www.instagram.com/sonyxbysoniya" target="_blank" rel="noopener"><svg class="ico"><use href="#i-cam"/></svg>Instagram</a>
           <a class="btn" href="https://www.tiktok.com/@sonyxbysoniya" target="_blank" rel="noopener"><svg class="ico"><use href="#i-note"/></svg>TikTok</a>
         </div>
-        <div class="proof"><span><b>23</b>&nbsp;full streams</span><span>Chapter&nbsp;<b>2</b>&nbsp;in progress</span><span><b>2</b>&nbsp;new clips daily</span></div>
+        <div class="proof"><span><b>1</b>&nbsp;new tip every day</span><span><b>30+</b>&nbsp;full PS5 streams</span><span>Live from&nbsp;<b>Nepal</b></span></div>
       </div>
-      <a class="feature" id="featured" href="https://www.youtube.com/watch?v=6Ne26jhtTK8" target="_blank" rel="noopener" style="text-decoration:none">
-        <div class="label"><span class="tag-live"><span class="pulse" style="background:#fff"></span>Latest stream</span><span>Ep 23 · Nov 24</span></div>
-        <div class="thumb"><img src="assets/v/6Ne26jhtTK8.webp" alt=""><span class="play"><i><svg><use href="#i-play"/></svg></i></span></div>
-        <h3>GTA 6 – Someone Tipped Off the Raid 😳 Bike Chase</h3>
+      <a class="feature" id="featured" href="https://www.youtube.com/watch?v=cIPSlooswrY" target="_blank" rel="noopener" style="text-decoration:none">
+        <div class="label"><span class="tag-live"><span class="pulse" style="background:#fff"></span>Latest stream</span><span>Dec 8 · 30 min</span></div>
+        <div class="thumb"><img src="assets/v/cIPSlooswrY.webp" alt="I hid from the cops in GTA 6"><span class="play"><i><svg><use href="#i-play"/></svg></i></span></div>
+        <h3>GTA 6 – I Hid From the Cops... Did It Work?</h3>
         <div class="row"><span class="btn yt sm" style="flex:1 1 100%"><svg class="ico"><use href="#i-play"/></svg>Watch now on YouTube</span></div>
       </a>
     </div>
@@ -556,13 +598,39 @@ footer{border-top:1px solid var(--line);background:var(--night-2);padding-block:
   <section class="sec">
     <div class="wrap">
       <div class="stats">
-        <div class="stat"><b>23</b><span>Full GTA 6 streams</span></div>
-        <div class="stat"><b>Ch. 2</b><span>Story in progress</span></div>
-        <div class="stat"><b>5:30 · 19:30</b><span>Daily clip drops (NPT)</span></div>
-        <div class="stat"><b>PS5</b><span>Live from Nepal 🇳🇵</span></div>
+        <div class="stat"><b>#1&ndash;#10</b><span>GTA 6 Tips Daily series</span></div>
+        <div class="stat"><b>30+</b><span>Full PS5 streams</span></div>
+        <div class="stat"><b>7:30 PM</b><span>New tip daily (Nepal time)</span></div>
+        <div class="stat"><b>3</b><span>Platforms: YouTube, TikTok, Instagram</span></div>
       </div>
     </div>
   </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <div><span class="eyebrow">GTA 6 Tips Daily</span><h2 class="h2">Tips <em>worth stealing</em></h2></div>
+        <div class="rail-nav"><button type="button" data-rail="-1" aria-label="Scroll left"><svg class="ico"><use href="#i-left"/></svg></button><button type="button" data-rail="1" aria-label="Scroll right"><svg class="ico"><use href="#i-right"/></svg></button></div>
+      </div>
+      <div class="rail" id="tipRail"></div>
+      <div class="btns" style="margin-top:24px">
+        <a class="btn yt" href="https://www.youtube.com/@SONYXBYSONIYA/shorts" target="_blank" rel="noopener"><svg class="ico"><use href="#i-yt"/></svg>Watch every tip on YouTube</a>
+        <a class="btn" href="https://www.tiktok.com/@sonyxbysoniya" target="_blank" rel="noopener"><svg class="ico"><use href="#i-note"/></svg>TikTok</a>
+        <a class="btn" href="https://www.instagram.com/sonyxbysoniya" target="_blank" rel="noopener"><svg class="ico"><use href="#i-cam"/></svg>Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt">
+    <div class="wrap">
+      <div class="why">
+        <div><b>01</b><h3>Short, sweet &amp; useful</h3><p>Every tip is under a minute: one trick, one secret or one detail you can use in your next session.</p></div>
+        <div><b>02</b><h3>Tested, not guessed</h3><p>Nothing is guessed. Every tip comes from my own live gameplay, so you can see it work.</p></div>
+        <div><b>03</b><h3>The full story, live</h3><p>Love a tip? Watch the whole Jason and Lucia story unfold in the streams, fails and chases included.</p></div>
+      </div>
+    </div>
+  </section>
+
 
   <section class="sec" style="padding-top:0">
     <div class="wrap">
@@ -598,7 +666,7 @@ footer{border-top:1px solid var(--line);background:var(--night-2);padding-block:
     <div class="wrap">
       <div class="head">
         <div><span class="eyebrow">Latest streams</span><h2 class="h2">Fresh from <em>Leonida</em></h2></div>
-        <a class="more" href="#watch">All 23 streams <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <a class="more" href="#watch">All streams <svg class="ico"><use href="#i-arrow"/></svg></a>
       </div>
       <div class="vgrid" id="homeStreams"></div>
     </div>
@@ -628,15 +696,10 @@ footer{border-top:1px solid var(--line);background:var(--night-2);padding-block:
     <div class="wrap">
       <div class="merch-band">
         <div style="display:grid;gap:14px;position:relative;z-index:1">
-          <span class="eyebrow">SONYX Store · Drop 01</span>
-          <h2 class="h2">Merch is <em>loading</em></h2>
-          <p class="lead">Tees, hoodies, prints and stickers for the squad. Get on the list and you'll see the drop first.</p>
-          <div class="btns"><a class="btn y" href="#store"><svg class="ico"><use href="#i-bag"/></svg>Preview the drop</a></div>
-        </div>
-        <div class="merch-row">
-          <div class="good"><div class="art"><svg><use href="#tee"/></svg></div></div>
-          <div class="good"><div class="art"><svg><use href="#hood"/></svg></div></div>
-          <div class="good"><div class="art"><svg><use href="#stickers"/></svg></div></div>
+          <span class="eyebrow">Live on PS5</span>
+          <h2 class="h2">Come play <em>with me</em></h2>
+          <p class="lead">Streams go live in the Nepal evening. Subscribe, tap the bell and watch the GTA 6 story with me in real time.</p>
+          <div class="btns"><a class="btn y" href="https://www.youtube.com/@SONYXBYSONIYA?sub_confirmation=1" target="_blank" rel="noopener"><svg class="ico"><use href="#i-yt"/></svg>Subscribe + hit the bell</a></div>
         </div>
       </div>
     </div>
@@ -842,7 +905,6 @@ footer{border-top:1px solid var(--line);background:var(--night-2);padding-block:
       <a class="lbtn" href="https://www.instagram.com/sonyxbysoniya" target="_blank" rel="noopener"><span class="i"><svg class="ico"><use href="#i-cam"/></svg></span><span><b>Instagram</b><small>Gaming facts, polls and Reels</small></span><svg class="ico"><use href="#i-arrow"/></svg></a>
       <a class="lbtn" href="https://www.tiktok.com/@sonyxbysoniya" target="_blank" rel="noopener"><span class="i"><svg class="ico"><use href="#i-note"/></svg></span><span><b>TikTok</b><small>Daily GTA 6 clips</small></span><svg class="ico"><use href="#i-arrow"/></svg></a>
       <a class="lbtn" href="#story"><span class="i"><svg class="ico"><use href="#i-book"/></svg></span><span><b>GTA 6 from Episode 1</b><small>The full story, in order</small></span><svg class="ico"><use href="#i-arrow"/></svg></a>
-      <a class="lbtn" href="#store"><span class="i"><svg class="ico"><use href="#i-bag"/></svg></span><span><b>Merch drop list</b><small>Be first for Drop 01</small></span><svg class="ico"><use href="#i-arrow"/></svg></a>
       <a class="lbtn" href="#home"><span class="i"><svg class="ico"><use href="#i-globe"/></svg></span><span><b>Explore the website</b><small>Streams, Hub and more</small></span><svg class="ico"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
@@ -857,7 +919,7 @@ footer{border-top:1px solid var(--line);background:var(--night-2);padding-block:
         <div class="tagline">PLAY <em>•</em> LAUGH <em>•</em> CHAOS</div>
         <p style="color:var(--muted);max-width:36ch">GTA 6 played live on PS5 from Nepal. Stay savage. Stay SONYX.</p>
       </div>
-      <div><h4>Explore</h4><ul><li><a href="#watch">Watch</a></li><li><a href="#story">GTA 6 Story</a></li><li><a href="#hub">Gaming Hub</a></li><li><a href="#store">Store</a></li><li><a href="#about">About</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="#watch">Watch</a></li><li><a href="#story">GTA 6 Story</a></li><li><a href="#hub">Gaming Hub</a></li><li></li><li><a href="#about">About</a></li></ul></div>
       <div><h4>Follow</h4><ul><li><a href="https://www.youtube.com/@SONYXBYSONIYA" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.instagram.com/sonyxbysoniya" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@sonyxbysoniya" target="_blank" rel="noopener">TikTok</a></li><li><a href="#links">All links</a></li></ul></div>
       <div><h4>Schedule</h4><ul><li style="color:var(--muted)">Live: Nepal evenings</li><li style="color:var(--muted)">Clips: 5:30 &amp; 19:30 NPT</li><li style="color:var(--muted)" class="clock">Nepal now: <span id="npt2">--:--</span></li></ul></div>
     </div>
@@ -982,9 +1044,21 @@ function streamCard(i){var v=S[i],n=i+1;return '<a class="vcard" href="'+YT+v[0]
 function shortCard(v){return '<a class="short" href="https://www.youtube.com/shorts/'+v[0]+'"'+ext()+' data-q="'+esc(v[1].toLowerCase())+'"><img src="assets/s/'+v[0]+'.webp" alt="" loading="lazy"><span class="cap"><small><svg class="ico" style="width:12px;height:12px"><use href="#i-play"/></svg>SHORT</small>'+esc(v[1])+'</span></a>'}
 function postCard(p){return '<a class="acard" href="#post-'+p.s+'"><div class="cover"><img src="'+p.img+'" alt="" loading="lazy"></div><div class="txt"><span class="cat">'+esc(p.c)+' · '+p.r+' read</span><h3>'+esc(p.t)+'</h3><p>'+esc(p.k)+'</p></div></a>'}
 
+var N=[
+["3zVi3QisbTg","What's Hidden in This Garage? Night Drives & a Red Sports Car","Dec 10"],
+["Romyiq_GmoQ","Police Are on Me! Hotel, Motorbike Chase & Wanted Stars","Dec 8"],
+["ymkXuVlQRec","Green Convertible Drive, BuckMe App & Hotel Arrival","Dec 8"],
+["cIPSlooswrY","I Hid From the Cops... Did It Work?","Dec 8"],
+["A6dX2K7uD_w","Rooftop Photo Shoot Mission Starts","Dec 8"],
+["xGqFufWHBQc","Raul's Big Score, Tattoo Invite & Mini Golf","Dec 8"],
+["QAxJ_B6AArE","Valentina, Ocean Beach & Buying a New Car","Dec 8"],
+["ZT5H2KD5haE","Who Is He Going to Meet? Bus Ride & Vice City Bike","Dec 7"],
+["BLftLMrEkoM","Jewelry Store Heist & Underwater Escape","Dec 6"]
+];
+function newCard(v){return '<a class="vcard" href="'+YT+v[0]+'"'+ext()+' data-q="'+esc(v[1].toLowerCase())+'"><div class="thumb"><img src="assets/v/'+v[0]+'.webp" alt="" loading="lazy"><span class="play"><i><svg><use href="#i-play"/></svg></i></span></div><h3>GTA 6 &ndash; '+esc(v[1])+'</h3><div class="vmeta"><span class="ep">NEW</span><span>'+v[2]+'</span></div></a>'}
 var rev=S.map(function(_,i){return i}).reverse();
-$("homeStreams").innerHTML=rev.slice(0,6).map(streamCard).join("");
-$("allStreams").innerHTML=rev.map(streamCard).join("");
+$("homeStreams").innerHTML=N.slice(0,6).map(newCard).join("");
+$("allStreams").innerHTML=N.map(newCard).join("")+rev.map(streamCard).join("");
 $("homeShorts").innerHTML=SHORTS.map(shortCard).join("");
 $("allShorts").innerHTML=SHORTS.map(shortCard).join("");
 $("homeHub").innerHTML=[POSTS[0],POSTS[3],POSTS[5]].map(postCard).join("");
@@ -992,8 +1066,13 @@ $("igGrid").innerHTML=IGP.map(function(p){return '<a class="ipost" href="'+IG+'"
 $("progress").innerHTML=S.map(function(_,i){return '<i'+(i+1>=CH2?' class="c2"':'')+'></i>'}).join("");
 $("storyPicks").innerHTML=[[0,"Start here"],[CH2-1,"Chapter 2 begins"],[S.length-1,"Latest episode"]].map(function(x){var v=S[x[0]];return '<a class="mini" href="'+YT+v[0]+'"'+ext()+'><div class="thumb"><img src="assets/v/'+v[0]+'.webp" alt="" loading="lazy"><span class="play"><i><svg><use href="#i-play"/></svg></i></span></div><b>'+x[1]+' · EP '+(x[0]+1)+'</b><span>'+esc(v[1].replace(/^GTA 6( –)? /,""))+'</span></a>'}).join("");
 
+
+/* Daily tips (live) + upcoming */
+var TIPS=[[1,"Trading card worth $6,000"],[2,"The map shows bank cash"],[3,"Keyless car? Use this app"],[4,"$500,000 bank limit"],[5,"Change Lucia's nails"],[6,"Dirt bike races"],[7,"3 optional things players skip","Today 7:30 PM NPT"],[8,"Stolen trucks sell for more","Dec 14"],[9,"Lucia works out at the gym","Dec 15"],[10,"Ultimate Edition wardrobe","Dec 16"]];
+$("tipRail").innerHTML=TIPS.map(function(t){var up=t[2];return '<a class="tip'+(up?' up':'')+'" href="https://www.youtube.com/@SONYXBYSONIYA/shorts"'+ext()+' title="Tip #'+t[0]+': '+esc(t[1])+'"><img src="assets/tips/'+t[0]+'.webp" alt="GTA 6 Tip #'+t[0]+': '+esc(t[1])+'" loading="lazy">'+(up?'<span class="soon">'+t[2]+'</span>':'')+'</a>'}).join("");
+
 /* ticker */
-var tick=["GTA 6 STORY · CHAPTER BY CHAPTER","LIVE ON PS5 FROM NEPAL","NEW CLIPS 5:30 AM & 7:30 PM NPT","SUBSCRIBE @SONYXBYSONIYA","PLAY · LAUGH · CHAOS","FOLLOW @SONYXBYSONIYA ON INSTAGRAM & TIKTOK"];
+var tick=["A NEW GTA 6 TIP EVERY DAY","FULL STORY LIVE ON PS5 FROM NEPAL","NEW TIP 7:30 PM NPT","SUBSCRIBE @SONYXBYSONIYA","PLAY · LAUGH · CHAOS","FOLLOW @SONYXBYSONIYA ON INSTAGRAM & TIKTOK"];
 var tk=tick.concat(tick).map(function(t){return "<span>"+esc(t)+"</span>"}).join("");
 $("ticker").innerHTML=tk+tk;
 
@@ -1045,7 +1124,7 @@ var tt;function toast(m){var t=$("toast");t.textContent=m;t.hidden=false;clearTi
 document.addEventListener("click",function(e){if(e.target.closest("#copyLink")){var u=location.href;try{navigator.clipboard.writeText(u).then(function(){toast("Link copied")},function(){toast("Copy this link: "+u)})}catch(err){toast("Copy this link: "+u)}}});
 
 /* router */
-var TITLES={home:"SONYX by Soniya · GTA 6 Live from Nepal (PS5 Streams & Shorts)",watch:"Watch · SONYX",story:"GTA 6 Story · SONYX",hub:"Gaming Hub · SONYX",store:"Store · SONYX",about:"About · SONYX",links:"Links · SONYX"};
+var TITLES={home:"SONYX by Soniya · GTA 6 Tips Daily & Live PS5 Streams from Nepal",watch:"Watch · SONYX",story:"GTA 6 Story · SONYX",hub:"Gaming Hub · SONYX",store:"Store · SONYX",about:"About · SONYX",links:"Links · SONYX"};
 function route(){var h=(location.hash||"#home").slice(1),view=h;
  if(h.indexOf("post-")===0){view=renderPost(h.slice(5))?"post":"hub"}
  if(!document.querySelector('[data-view="'+view+'"]'))view="home";
