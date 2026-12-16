@@ -136,9 +136,9 @@ p{margin:0}
 .ring img{position:relative;width:100%;height:100%;border-radius:50%;border:3px solid var(--night)}
 @keyframes spin{to{transform:rotate(1turn)}}
 .wordmark{position:relative;line-height:.8}
-.word{font-family:var(--display);font-size:clamp(84px,12vw,164px);letter-spacing:.02em;line-height:.82;display:block;color:#fff;text-shadow:4px 4px 0 var(--ink),-4px 4px 0 var(--ink),4px -4px 0 var(--ink),-4px -4px 0 var(--ink),0 14px 0 var(--pink),0 18px 30px rgba(255,45,120,.5);animation:settle .9s cubic-bezier(.2,.8,.2,1) both}
+.word{font-family:var(--display);font-size:clamp(84px,12vw,164px);letter-spacing:.02em;line-height:.82;display:block;color:#fff;text-shadow:4px 4px 0 var(--ink),-4px 4px 0 var(--ink),4px -4px 0 var(--ink),-4px -4px 0 var(--ink),7px 4px 0 var(--pink),10px 8px 26px rgba(255,45,120,.5);animation:settle .9s cubic-bezier(.2,.8,.2,1) both}
 @keyframes settle{from{transform:translateY(24px) scale(.94);opacity:.4}}
-.script{position:absolute;right:-6px;bottom:-30px;font-family:var(--script);font-size:clamp(36px,4.4vw,56px);color:var(--pink);transform:rotate(-7deg);text-shadow:0 0 20px rgba(255,45,120,.7),0 2px 0 #000}
+.script{display:block;text-align:right;margin:14px -4px 0 0;font-family:var(--script);font-size:clamp(36px,4.4vw,56px);line-height:1;color:var(--pink);transform:rotate(-5deg);text-shadow:-2px -2px 0 var(--ink),2px -2px 0 var(--ink),-2px 2px 0 var(--ink),2px 2px 0 var(--ink),0 3px 0 var(--ink),0 0 18px rgba(255,45,135,.55)}
 .hero h1{font-family:var(--display);font-size:clamp(34px,4.2vw,54px);line-height:1;margin:44px 0 16px;color:var(--fg);text-shadow:3px 3px 0 var(--ink),-2px 2px 0 var(--ink),0 6px 0 var(--ink)}
 .hero h1 span{color:var(--yellow)}
 .hero .lead{color:#ddd2ea;font-size:19px}
@@ -436,7 +436,7 @@ footer{border-top:1px solid var(--line);background:var(--night-2);padding-block:
   .id{gap:14px}
   .ring{width:70px;height:70px;padding:3px}
   .word{font-size:clamp(58px,18vw,80px)}
-  .script{font-size:30px;bottom:-20px;right:-2px}
+  .script{font-size:30px;margin-top:10px}
   .hero h1{margin-top:34px}
   .hero .btns .btn{flex:1 1 calc(50% - 6px)}
   .hero .btns .btn.yt{flex-basis:100%}
